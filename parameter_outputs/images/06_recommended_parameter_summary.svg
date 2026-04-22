@@ -1,0 +1,37 @@
+<svg viewBox="0 0 1040 430" width="100%" height="auto" role="img" aria-label="Recommended Parameter Choices" xmlns="http://www.w3.org/2000/svg">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="30" font-size="18" font-weight="700" fill="#111827">Recommended Parameter Choices</text>
+<text x="24" y="52" font-size="12" fill="#6b7280">Chosen values balance interpretability, operational meaning, and stable anomaly rates.</text>
+<rect x="42" y="78" width="300" height="96" fill="#f9fafb" stroke="#d1d5db" rx="8"/>
+<text x="58" y="102" font-size="12" font-weight="700" fill="#6b7280">Resampling</text>
+<text x="58" y="130" font-size="22" font-weight="700" fill="#111827">15 minutes</text>
+<text x="58" y="154" font-size="11" fill="#6b7280">captures demand movement without extreme noise</text>
+<rect x="370" y="78" width="300" height="96" fill="#f9fafb" stroke="#d1d5db" rx="8"/>
+<text x="386" y="102" font-size="12" font-weight="700" fill="#6b7280">Window</text>
+<text x="386" y="130" font-size="22" font-weight="700" fill="#111827">16 points = 4h</text>
+<text x="386" y="154" font-size="11" fill="#6b7280">captures buildup, peak, and decline</text>
+<rect x="698" y="78" width="300" height="96" fill="#f9fafb" stroke="#d1d5db" rx="8"/>
+<text x="714" y="102" font-size="12" font-weight="700" fill="#6b7280">MP threshold</text>
+<text x="714" y="130" font-size="22" font-weight="700" fill="#111827">95th percentile</text>
+<text x="714" y="154" font-size="11" fill="#6b7280">selective but enough cases to analyze</text>
+<rect x="42" y="202" width="300" height="96" fill="#f9fafb" stroke="#d1d5db" rx="8"/>
+<text x="58" y="226" font-size="12" font-weight="700" fill="#6b7280">Demand proxy</text>
+<text x="58" y="254" font-size="22" font-weight="700" fill="#111827">90th percentile</text>
+<text x="58" y="278" font-size="11" fill="#6b7280">business high-demand comparison label</text>
+<rect x="370" y="202" width="300" height="96" fill="#f9fafb" stroke="#d1d5db" rx="8"/>
+<text x="386" y="226" font-size="12" font-weight="700" fill="#6b7280">SAX PAA</text>
+<text x="386" y="254" font-size="22" font-weight="700" fill="#111827">4 segments</text>
+<text x="386" y="278" font-size="11" fill="#6b7280">one symbolic segment per hour</text>
+<rect x="698" y="202" width="300" height="96" fill="#f9fafb" stroke="#d1d5db" rx="8"/>
+<text x="714" y="226" font-size="12" font-weight="700" fill="#6b7280">SAX alphabet</text>
+<text x="714" y="254" font-size="22" font-weight="700" fill="#111827">5 symbols</text>
+<text x="714" y="278" font-size="11" fill="#6b7280">interpretable low-to-high states</text>
+<rect x="42" y="326" width="300" height="96" fill="#f9fafb" stroke="#d1d5db" rx="8"/>
+<text x="58" y="350" font-size="12" font-weight="700" fill="#6b7280">SAX rarity</text>
+<text x="58" y="378" font-size="22" font-weight="700" fill="#111827">5th percentile</text>
+<text x="58" y="402" font-size="11" fill="#6b7280">rare-word anomaly definition</text>
+<rect x="370" y="326" width="300" height="96" fill="#f9fafb" stroke="#d1d5db" rx="8"/>
+<text x="386" y="350" font-size="12" font-weight="700" fill="#6b7280">Lead lookback</text>
+<text x="386" y="378" font-size="22" font-weight="700" fill="#111827">240 minutes</text>
+<text x="386" y="402" font-size="11" fill="#6b7280">same horizon as 4-hour window</text>
+</svg>

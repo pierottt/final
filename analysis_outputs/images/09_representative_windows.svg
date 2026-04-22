@@ -1,0 +1,27 @@
+<svg viewBox="0 0 860 360" width="100%" height="auto" role="img" aria-label="Representative 4-Hour Window Shapes" xmlns="http://www.w3.org/2000/svg">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="30" font-size="18" font-weight="700" fill="#111827">Representative 4-Hour Window Shapes</text>
+<text x="24" y="52" font-size="12" fill="#6b7280">Compare anomaly shapes rather than only anomaly counts.</text>
+<line x1="62" y1="72" x2="62" y2="308" stroke="#9ca3af"/>
+<line x1="62" y1="308" x2="700" y2="308" stroke="#9ca3af"/>
+<line x1="62" y1="72.0" x2="700" y2="72.0" stroke="#e5e7eb"/>
+<line x1="62" y1="190.0" x2="700" y2="190.0" stroke="#e5e7eb"/>
+<line x1="62" y1="308.0" x2="700" y2="308.0" stroke="#e5e7eb"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="62.0,275.3 104.5,177.0 147.1,177.0 189.6,242.5 232.1,144.3 274.7,177.0 317.2,177.0 359.7,242.5 402.3,242.5 444.8,144.3 487.3,308.0 529.9,275.3 572.4,209.8 614.9,209.8 657.5,209.8 700.0,111.5"/>
+<polyline fill="none" stroke="#f97316" stroke-width="2.2" points="62.0,198.6 104.5,271.5 147.1,162.1 189.6,235.1 232.1,198.6 274.7,198.6 317.2,162.1 359.7,162.1 402.3,271.5 444.8,271.5 487.3,271.5 529.9,271.5 572.4,162.1 614.9,125.7 657.5,125.7 700.0,235.1"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="62.0,158.3 104.5,271.3 147.1,158.3 189.6,158.3 232.1,214.8 274.7,271.3 317.2,271.3 359.7,271.3 402.3,158.3 444.8,158.3 487.3,214.8 529.9,158.3 572.4,271.3 614.9,158.3 657.5,271.3 700.0,158.3"/>
+<polyline fill="none" stroke="#9ca3af" stroke-width="2.2" points="62.0,72.0 104.5,164.8 147.1,127.7 189.6,220.5 232.1,164.8 274.7,201.9 317.2,220.5 359.7,276.2 402.3,239.0 444.8,239.0 487.3,276.2 529.9,220.5 572.4,239.0 614.9,183.4 657.5,239.0 700.0,239.0"/>
+<line x1="728" y1="94" x2="756" y2="94" stroke="#2563eb" stroke-width="3"/>
+<text x="764" y="98" font-size="11" fill="#111827">MP only</text>
+<text x="764" y="113" font-size="10" fill="#6b7280">2024-07-31 09:45</text>
+<line x1="728" y1="136" x2="756" y2="136" stroke="#f97316" stroke-width="3"/>
+<text x="764" y="140" font-size="11" fill="#111827">SAX only</text>
+<text x="764" y="155" font-size="10" fill="#6b7280">2024-04-22 10:45</text>
+<line x1="728" y1="178" x2="756" y2="178" stroke="#dc2626" stroke-width="3"/>
+<text x="764" y="182" font-size="11" fill="#111827">Overlap</text>
+<text x="764" y="197" font-size="10" fill="#6b7280">2024-06-21 04:15</text>
+<line x1="728" y1="220" x2="756" y2="220" stroke="#9ca3af" stroke-width="3"/>
+<text x="764" y="224" font-size="11" fill="#111827">Typical</text>
+<text x="764" y="239" font-size="10" fill="#6b7280">2024-07-01 14:30</text>
+<text x="381.0" y="342" text-anchor="middle" font-size="12" fill="#6b7280">Window position, 15-minute intervals</text>
+</svg>

@@ -1,0 +1,86 @@
+<svg viewBox="0 0 1120 620" width="100%" height="auto" role="img" aria-label="Course Concept Comparison Matrix" xmlns="http://www.w3.org/2000/svg">
+<rect width="100%" height="100%" fill="white"/>
+<text x="28" y="36" font-size="20" font-weight="700" fill="#111827">Course Concept Comparison Matrix</text>
+<text x="28" y="60" font-size="12" fill="#6b7280">How each concept contributes to the Uber demand time series analysis.</text>
+
+<rect x="28" y="88" width="1064" height="44" fill="#111827" rx="6"/>
+<text x="48" y="116" font-size="13" font-weight="700" fill="white">Concept</text>
+<text x="252" y="116" font-size="13" font-weight="700" fill="white">Interpretability</text>
+<text x="430" y="116" font-size="13" font-weight="700" fill="white">Temporal shape</text>
+<text x="602" y="116" font-size="13" font-weight="700" fill="white">Labels needed</text>
+<text x="760" y="116" font-size="13" font-weight="700" fill="white">Sensitivity</text>
+<text x="934" y="116" font-size="13" font-weight="700" fill="white">Course role</text>
+
+<rect x="28" y="132" width="1064" height="82" fill="#f9fafb" stroke="#e5e7eb"/>
+<text x="48" y="160" font-size="14" font-weight="700" fill="#111827">Matrix Profile</text>
+<text x="48" y="181" font-size="11" fill="#6b7280">subsequence discord discovery</text>
+<rect x="248" y="150" width="112" height="26" fill="#dcfce7" stroke="#86efac" rx="5"/>
+<text x="304" y="168" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">Medium-high</text>
+<rect x="424" y="150" width="112" height="26" fill="#dbeafe" stroke="#93c5fd" rx="5"/>
+<text x="480" y="168" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">High</text>
+<rect x="596" y="150" width="112" height="26" fill="#dcfce7" stroke="#86efac" rx="5"/>
+<text x="652" y="168" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">No labels</text>
+<rect x="754" y="150" width="112" height="26" fill="#fef3c7" stroke="#fcd34d" rx="5"/>
+<text x="810" y="168" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">Medium</text>
+<text x="928" y="155" font-size="11" fill="#111827">Similarity search, motifs,</text>
+<text x="928" y="173" font-size="11" fill="#111827">discords, z-normalized windows</text>
+
+<rect x="28" y="214" width="1064" height="82" fill="white" stroke="#e5e7eb"/>
+<text x="48" y="242" font-size="14" font-weight="700" fill="#111827">SAX/PAA</text>
+<text x="48" y="263" font-size="11" fill="#6b7280">symbolic dimensionality reduction</text>
+<rect x="248" y="232" width="112" height="26" fill="#dcfce7" stroke="#86efac" rx="5"/>
+<text x="304" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">High</text>
+<rect x="424" y="232" width="112" height="26" fill="#fef3c7" stroke="#fcd34d" rx="5"/>
+<text x="480" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">Coarse</text>
+<rect x="596" y="232" width="112" height="26" fill="#dcfce7" stroke="#86efac" rx="5"/>
+<text x="652" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">No labels</text>
+<rect x="754" y="232" width="112" height="26" fill="#fee2e2" stroke="#fca5a5" rx="5"/>
+<text x="810" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#991b1b">High</text>
+<text x="928" y="237" font-size="11" fill="#111827">PAA compression, SAX words,</text>
+<text x="928" y="255" font-size="11" fill="#111827">rare symbolic pattern mining</text>
+
+<rect x="28" y="296" width="1064" height="82" fill="#f9fafb" stroke="#e5e7eb"/>
+<text x="48" y="324" font-size="14" font-weight="700" fill="#111827">Threshold Baseline</text>
+<text x="48" y="345" font-size="11" fill="#6b7280">90th percentile high-demand proxy</text>
+<rect x="248" y="314" width="112" height="26" fill="#dcfce7" stroke="#86efac" rx="5"/>
+<text x="304" y="332" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">High</text>
+<rect x="424" y="314" width="112" height="26" fill="#fee2e2" stroke="#fca5a5" rx="5"/>
+<text x="480" y="332" text-anchor="middle" font-size="12" font-weight="700" fill="#991b1b">Low</text>
+<rect x="596" y="314" width="112" height="26" fill="#dcfce7" stroke="#86efac" rx="5"/>
+<text x="652" y="332" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">No labels</text>
+<rect x="754" y="314" width="112" height="26" fill="#fef3c7" stroke="#fcd34d" rx="5"/>
+<text x="810" y="332" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">Quantile</text>
+<text x="928" y="319" font-size="11" fill="#111827">Business proxy and baseline,</text>
+<text x="928" y="337" font-size="11" fill="#111827">not true anomaly ground truth</text>
+
+<rect x="28" y="378" width="1064" height="82" fill="white" stroke="#e5e7eb"/>
+<text x="48" y="406" font-size="14" font-weight="700" fill="#111827">Z-Norm + Windowing</text>
+<text x="48" y="427" font-size="11" fill="#6b7280">fair fixed-length shape comparison</text>
+<rect x="248" y="396" width="112" height="26" fill="#fef3c7" stroke="#fcd34d" rx="5"/>
+<text x="304" y="414" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">Medium</text>
+<rect x="424" y="396" width="112" height="26" fill="#dbeafe" stroke="#93c5fd" rx="5"/>
+<text x="480" y="414" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">Required</text>
+<rect x="596" y="396" width="112" height="26" fill="#dcfce7" stroke="#86efac" rx="5"/>
+<text x="652" y="414" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">No labels</text>
+<rect x="754" y="396" width="112" height="26" fill="#fef3c7" stroke="#fcd34d" rx="5"/>
+<text x="810" y="414" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">Window</text>
+<text x="928" y="401" font-size="11" fill="#111827">Preprocessing for shape-based</text>
+<text x="928" y="419" font-size="11" fill="#111827">subsequence comparison</text>
+
+<rect x="28" y="460" width="1064" height="82" fill="#f9fafb" stroke="#e5e7eb"/>
+<text x="48" y="488" font-size="14" font-weight="700" fill="#111827">Parameter Analysis</text>
+<text x="48" y="509" font-size="11" fill="#6b7280">15 min, 4h, 95%, PAA=4, alphabet=5</text>
+<rect x="248" y="478" width="112" height="26" fill="#dcfce7" stroke="#86efac" rx="5"/>
+<text x="304" y="496" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">High</text>
+<rect x="424" y="478" width="112" height="26" fill="#fef3c7" stroke="#fcd34d" rx="5"/>
+<text x="480" y="496" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">Indirect</text>
+<rect x="596" y="478" width="112" height="26" fill="#dcfce7" stroke="#86efac" rx="5"/>
+<text x="652" y="496" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">No labels</text>
+<rect x="754" y="478" width="112" height="26" fill="#fee2e2" stroke="#fca5a5" rx="5"/>
+<text x="810" y="496" text-anchor="middle" font-size="12" font-weight="700" fill="#991b1b">Central</text>
+<text x="928" y="483" font-size="11" fill="#111827">Experimental design and</text>
+<text x="928" y="501" font-size="11" fill="#111827">methodological justification</text>
+
+<rect x="28" y="564" width="1064" height="34" fill="#f3f4f6" stroke="#e5e7eb" rx="6"/>
+<text x="48" y="586" font-size="12" fill="#374151">Main takeaway: Matrix Profile and SAX/PAA study unusual temporal shape, while the threshold baseline measures high volume. Parameter choices define what each comparison means.</text>
+</svg>

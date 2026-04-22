@@ -1,0 +1,29 @@
+<svg viewBox="0 0 880 340" width="100%" height="auto" role="img" aria-label="SAX Parameter Sensitivity" xmlns="http://www.w3.org/2000/svg">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="30" font-size="18" font-weight="700" fill="#111827">SAX Parameter Sensitivity</text>
+<text x="24" y="52" font-size="12" fill="#6b7280">Cells show unique SAX words. PAA=4 and alphabet=5 balance detail and interpretability.</text>
+<text x="190.0" y="66" text-anchor="middle" font-size="11" fill="#6b7280">alpha 3</text>
+<text x="282.0" y="66" text-anchor="middle" font-size="11" fill="#6b7280">alpha 5</text>
+<text x="374.0" y="66" text-anchor="middle" font-size="11" fill="#6b7280">alpha 7</text>
+<text x="132" y="109.0" text-anchor="end" font-size="11" fill="#6b7280">PAA 2</text>
+<rect x="144" y="82" width="89" height="43" fill="#eff6ff"/>
+<text x="190.0" y="109.0" text-anchor="middle" font-size="12" fill="#111827">3</text>
+<rect x="236" y="82" width="89" height="43" fill="#eef5fe"/>
+<text x="282.0" y="109.0" text-anchor="middle" font-size="12" fill="#111827">5</text>
+<rect x="328" y="82" width="89" height="43" fill="#eef5fe"/>
+<text x="374.0" y="109.0" text-anchor="middle" font-size="12" fill="#111827">5</text>
+<text x="132" y="155.0" text-anchor="end" font-size="11" fill="#6b7280">PAA 4</text>
+<rect x="144" y="128" width="89" height="43" fill="#eef5fe"/>
+<text x="190.0" y="155.0" text-anchor="middle" font-size="12" fill="#111827">55</text>
+<rect x="236" y="128" width="89" height="43" fill="#edf4fe"/>
+<text x="282.0" y="155.0" text-anchor="middle" font-size="12" fill="#111827">236</text>
+<rect x="328" y="128" width="89" height="43" fill="#ebf3fe"/>
+<text x="374.0" y="155.0" text-anchor="middle" font-size="12" fill="#111827">550</text>
+<text x="132" y="201.0" text-anchor="end" font-size="11" fill="#6b7280">PAA 8</text>
+<rect x="144" y="174" width="89" height="43" fill="#d2dff9"/>
+<text x="190.0" y="201.0" text-anchor="middle" font-size="12" fill="#111827">4445</text>
+<rect x="236" y="174" width="89" height="43" fill="#4e75e1"/>
+<text x="282.0" y="201.0" text-anchor="middle" font-size="12" fill="#111827">24878</text>
+<rect x="328" y="174" width="89" height="43" fill="#1d4ed8"/>
+<text x="374.0" y="201.0" text-anchor="middle" font-size="12" fill="#111827">32624</text>
+</svg>
